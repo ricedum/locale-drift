@@ -1,0 +1,22 @@
+{
+  "name": "locale-drift",
+  "version": "0.1.0",
+  "description": "Find new translation keys that are missing from sibling JSON locale files.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ricedum/locale-drift.git"
+  },
+  "type": "module",
+  "bin": {
+    "locale-drift": "bin/locale-drift.js"
+  },
+  "files": ["bin", "src"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "keywords": ["i18n", "locale", "translations", "git", "ci"]
+}
